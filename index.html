@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Men's Luxury Perfume Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <span class="brand-main">MEN'S</span>
+    <span class="brand-sub">LUXURY PERFUME</span>
+    <div class="brand-line"></div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="#" class="nav-link active">Home</a></li>
+      <li><a href="#" class="nav-link">Collections</a></li>
+      <li><a href="#" class="nav-link">Best Sellers</a></li>
+      <li><a href="#" class="nav-link">Gifts</a></li>
+      <li><a href="#" class="nav-link">About</a></li>
+    </ul>
+  </nav>
+
+  <div class="cart-icon-container">
+    <button class="cart-toggle" id="cart-toggle">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="cart-badge" id="cart-count">0</span>
+    </button>
+    <div class="cart-info">
+      <span id="cart-total">0</span> ETB
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>ELEVATE YOUR SCENT</h1>
+    <p>Discover premium fragrances crafted for the modern gentleman</p>
+    <a href="#products" class="cta-button">Shop Collection <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+
+<section class="products" id="products">
+  <div class="section-title">
+    <h2>Premium Collections</h2>
+    <p>Curated selection of the world's finest fragrances</p>
+  </div>
+  <div class="products-grid" id="products-grid"></div>
+</section>
+
+<div class="features">
+  <div class="feature">
+    <i class="fas fa-shipping-fast"></i>
+    <h3>Free Shipping</h3>
+    <p>On orders over 15,000 ETB</p>
+  </div>
+  <div class="feature">
+    <i class="fas fa-award"></i>
+    <h3>Authentic Products</h3>
+    <p>100% genuine guaranteed</p>
+  </div>
+  <div class="feature">
+    <i class="fas fa-headset"></i>
+    <h3>Expert Support</h3>
+    <p>Fragrance consultation available</p>
+  </div>
+  <div class="feature">
+    <i class="fas fa-gift"></i>
+    <h3>Gift Packaging</h3>
+    <p>Elegant complimentary wrapping</p>
+  </div>
+</div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <h2><i class="fas fa-shopping-bag"></i> Your Shopping Bag</h2>
+    <button class="close-cart" id="close-cart">&times;</button>
+  </div>
+  
+  <div class="cart-items" id="cart-items">
+    <!-- Cart items will be dynamically added here -->
+    <div class="empty-cart" id="empty-cart">
+      <i class="fas fa-shopping-bag"></i>
+      <p>Your bag is empty</p>
+      <p>Add some luxurious fragrances</p>
+    </div>
+  </div>
+  
+  <div class="cart-summary">
+    <div class="summary-row">
+      <span>Items:</span>
+      <span id="modal-count">0</span>
+    </div>
+    <div class="summary-row">
+      <span>Subtotal:</span>
+      <span id="modal-total">0</span> ETB
+    </div>
+    <div class="summary-row total">
+      <span>Total:</span>
+      <span id="modal-total-final">0</span> ETB
+    </div>
+    
+    <button id="checkout-btn" class="checkout-btn">
+      <i class="fas fa-lock"></i> Proceed to Checkout
+    </button>
+    <button id="continue-shopping" class="continue-btn">
+      Continue Shopping
+    </button>
+  </div>
+</div>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>MEN'S LUXURY PERFUME</h3>
+      <p>Elevating your presence with timeless fragrances since 2024</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <a href="#">Shop All</a>
+      <a href="#">New Arrivals</a>
+      <a href="#">Best Sellers</a>
+      <a href="#">Gift Cards</a>
+    </div>
+    <div class="footer-section">
+      <h4>Support</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">FAQ</a>
+      <a href="#">Shipping & Returns</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+    <div class="footer-section">
+      <h4>Newsletter</h4>
+      <p>Subscribe for exclusive offers</p>
+      <div class="newsletter">
+        <input type="email" placeholder="Your email address">
+        <button><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>&copy; 2024 Men's Luxury Perfume Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
